@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ConverterApp</class>
+ <widget class="QWidget" name="ConverterApp">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>900</width>
+    <height>496</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Markdown/HTML/PDF Converter</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget{
+	background-color: #111111;
+	color: #ffffff;
+	font-weight: bold;
+}
+
+QTextEdit{
+	border-radius: 20px;
+	background-color: #1a1a1a;
+	padding: 8px;
+}
+
+QPushButton[class = &quot;convert&quot;]{
+	background-color: #3e3e3e;
+	border-radius: 30px;
+	border: none;
+	padding: 8px;
+}
+
+QPushButton[class = &quot;func&quot;]{
+	background-color: #1c1c1c;
+	border-radius: 30px;
+	border: none;
+	padding: 8px;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QLabel" name="statusLabel">
+     <property name="styleSheet">
+      <string notr="true">font-size: 16px</string>
+     </property>
+     <property name="text">
+      <string>Status: Ready</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="textLabelsLayout">
+     <item>
+      <widget class="QLabel" name="labelMarkdown">
+       <property name="text">
+        <string>    Markdown:</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="labelHTML">
+       <property name="text">
+        <string>    HTML:</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="textEditsLayout">
+     <item>
+      <widget class="QTextEdit" name="markdownTextEdit"/>
+     </item>
+     <item>
+      <widget class="QTextEdit" name="htmlTextEdit"/>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QGridLayout" name="conversionButtonsLayout">
+     <item row="0" column="0">
+      <widget class="QPushButton" name="mdToHtmlButton">
+       <property name="text">
+        <string>Markdown → HTML</string>
+       </property>
+       <property name="class" stdset="0">
+        <string>convert</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QPushButton" name="mdToPdfButton">
+       <property name="text">
+        <string>Markdown → PDF</string>
+       </property>
+       <property name="class" stdset="0">
+        <string>convert</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="0">
+      <widget class="QPushButton" name="htmlToMdButton">
+       <property name="text">
+        <string>HTML → Markdown</string>
+       </property>
+       <property name="class" stdset="0">
+        <string>convert</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QPushButton" name="htmlToPdfButton">
+       <property name="text">
+        <string>HTML → PDF</string>
+       </property>
+       <property name="class" stdset="0">
+        <string>convert</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="0">
+      <widget class="QPushButton" name="pdfToMdButton">
+       <property name="text">
+        <string>PDF → Markdown</string>
+       </property>
+       <property name="class" stdset="0">
+        <string>convert</string>
+       </property>
+      </widget>
+     </item>
+     <item row="2" column="1">
+      <widget class="QPushButton" name="pdfToHtmlButton">
+       <property name="text">
+        <string>PDF → HTML</string>
+       </property>
+       <property name="class" stdset="0">
+        <string>convert</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="fileButtonsLayout">
+     <item>
+      <widget class="QPushButton" name="loadFileButton">
+       <property name="text">
+        <string>Load File</string>
+       </property>
+       <property name="class" stdset="0">
+        <string>func</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="clearButton">
+       <property name="text">
+        <string>Clear All</string>
+       </property>
+       <property name="class" stdset="0">
+        <string>func</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
